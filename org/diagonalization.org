@@ -1,0 +1,11 @@
+* Diagonalization
+** Learned about diagonalization
+** Decomposing a matrix
+*** A = PDP^-1
+** Extension of Eigen Vector decomposition
+** Optimisation Problem
+*** A^n = PD^{n}P^-1
+** Where it helps
+- Fibonacci Series
+- Machine Learning Use Cases
+** Asymmetric Returns
