@@ -2,7 +2,7 @@
 #+DATE: 2027-01-01
 #+JEKYLL_LAYOUT: post
 #+JEKYLL_CATEGORIES: algorithms
-#+JEKYLL_TAGS: graph sorted python algorithms topo sort
+#+JEKYLL_TAGS: graph python algorithms topo sort
 #+OPTIONS: toc:2 num:2 ^:nil
 * Graph algorithms in Python
 ** Intent
